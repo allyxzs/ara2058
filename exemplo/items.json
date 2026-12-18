@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Wetland buffer",
+      "risk_reduction": 86,
+      "co_benefit": 90,
+      "cost_m": 35
+    },
+    {
+      "name": "Cool roofs",
+      "risk_reduction": 64,
+      "co_benefit": 55,
+      "cost_m": 20
+    },
+    {
+      "name": "Flood gates",
+      "risk_reduction": 92,
+      "co_benefit": 30,
+      "cost_m": 85
+    },
+    {
+      "name": "Drought crops",
+      "risk_reduction": 78,
+      "co_benefit": 70,
+      "cost_m": 15
+    },
+    {
+      "name": "Shade corridors",
+      "risk_reduction": 58,
+      "co_benefit": 82,
+      "cost_m": 12
+    },
+    {
+      "name": "Early warning",
+      "risk_reduction": 88,
+      "co_benefit": 45,
+      "cost_m": 8
+    }
+  ]
+}
